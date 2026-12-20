@@ -5,4 +5,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_zeus.mk
+    $(LOCAL_DIR)/lineage_zeus.mk \
+    $(LOCAL_DIR)/rr_zeus.mk
